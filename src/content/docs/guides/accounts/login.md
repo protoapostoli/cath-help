@@ -1,13 +1,12 @@
 ---
-title: Login
+title: Log In
+description: How to sign in to Catholic Office.
 ---
 
-## How do I login?
+You need an account to sign in. If you do not have one, ask your calendar administrator to invite you. See [Accept an invitation](/guides/accounts/invite_accept/).
 
-In order to login and access the CatholicOffice calendaring app, you'll need an account. If you don't already have an account, you'll need to contact your calendar administrator for one.
+1. Go to **[catholicoffice.com](https://catholicoffice.com)** and click **Login**.
+2. Enter the **email address** and **password** you used when you created your account.
+3. Click **Login**.
 
-## Account Login
-
-To login, head over to [CatholicOffice.com](https://catholicoffice.com) and click **Login**. This will take you to the login page.
-
-Once there, be sure to input your email address and password you created the account with. Once this info is input, just click the "Login" button.
+If you cannot sign in, check the email address for typos. If you forgot your password, see [Forgot your password](/guides/accounts/pass_lost/).

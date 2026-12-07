@@ -1,18 +1,19 @@
 ---
 title: Invite a New User
+description: Invite a staff member, clergy member, or volunteer to your parish account.
 ---
 
- - Login to Catholic Office.
- - At the top of the page, locate and click the name of your parish.
- - Next, click on Parish Settings.
- - Now, scroll down to the section that says, '**Add User to Catholic Office Team**.'
- - In the textbox in this section, type in the email of the person you want to invite.
- - Click on either Administrator or User.
- - Finally, click on Add.
- - All done!
- 
- That was easy. :)
+You need the **Member Management** permission to invite someone. See [User Permissions & Roles](/guides/accounts/permissions/).
+
+1. Sign in and click your **parish name** at the top of the page.
+2. Open **Parish Settings**.
+3. Find the section **Add User to Catholic Office Team**.
+4. Enter the person's **email address**.
+5. Choose **Administrator** or **User**.
+6. Click **Add**.
+
+They will get an email with a link to accept the invitation. See [Accept an invitation](/guides/accounts/invite_accept/).
 
 :::tip
-You must have permission from an administrator in order to invite users to join the parish.
+Choose **User** unless the person needs to manage the parish itself. You can change individual permissions later.
 :::
