@@ -1,14 +1,21 @@
 ---
 title: Invites & RSVPs Overview
-description: Overview of the Invites and RSVP system.
+description: Create an event invitation, send it to guests, collect RSVPs, and keep track of your guest list.
 ---
 
-Invites and RSVPs are essential for event planning. Information on them can be found over on the left.
+**Invites & RSVPs** lets you invite guests to a parish event, collect their replies, and keep one guest list. Use it for things like a parish dinner, a memorial, or a special Mass with a reception.
 
-Invite and RSVP Options:
- - Create Invitations
- - Upload images created from Canva or other sources
- - Send out Invitations via the built-in system
- - Collect RSVPs from your guests
- - View the Guest List
- - Send Email messages to your guests about your event
+## How it fits together
+
+1. **Create the event** with the [Event Wizard](/guides/rsvp_invites/event_wizard/). Add the name, date, place, and a picture or flyer.
+2. **Add guests** from your contacts, from the parish directory, or by typing or pasting email addresses.
+3. **Send the invitation.** Guests get an email with a link to reply.
+4. **Collect RSVPs.** Guests reply yes, no, or maybe. You can see every reply as it comes in.
+5. **Email your guests** with updates, such as a change of time or a reminder.
+
+## Pages in this section
+
+- [Event Wizard](/guides/rsvp_invites/event_wizard/)
+- [Create invitations](/guides/rsvp_invites/createinvite/)
+- [Guest list](/guides/rsvp_invites/guestlist/)
+- [Invites & RSVPs reference](/reference/rsvp_event_wizard/)
