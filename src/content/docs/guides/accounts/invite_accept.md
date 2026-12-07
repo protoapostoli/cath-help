@@ -1,20 +1,18 @@
 ---
-title: Accept Invitation
+title: Accept an Invitation
+description: Accept an invitation to join a parish, create your account, and sign in.
 ---
 
-In order to accept an invitation and start using the system, you'll need to be sure your Calendar Admin has sent you an invite. Check your email (including your spam folder) for an email from Catholic Office.
+Your calendar administrator sends an invitation by email. Check your spam folder if you do not see it.
 
-Once you have an invite, open the email and click the button to accept the inivitation and be taken to the registration form. On the registration form, you'll need to fill out all the required fields before submitting. Once you have submitted the registration form, you'll be able to login using the login link on https://catholicoffice.com.
+1. Open the email and click the button to **accept the invitation**.
+2. Fill in every required field on the registration form, then submit.
+3. Sign in at [catholicoffice.com](https://catholicoffice.com).
 
-:::note
-You MUST use the same email for registration as you received the invite at.
-
-If you received an email at user@gmail.com then you need to use user@gmail.com for your registration.
+:::caution
+Register with the **same email address** that received the invitation. If the invitation went to `user@gmail.com`, register with `user@gmail.com`.
 :::
 
-## Belonging to Two or More Parishes
+## Belonging to more than one parish
 
-We'vei mplemented the ability to allow a user to belong to multiple parishes at the same time (on the off chance parishes share staff). This means you have one login with access
-to multiple parishes.
-
-If you already have an account, you do not need to create another one. Just click "Accept Invitation" in the email we sent you.
+One login can belong to several parishes, for example when parishes share staff. If you already have an account, do not create another one. Click **Accept invitation** in the new email, and the new parish is added to your existing login.
