@@ -1,0 +1,60 @@
+---
+title: Novedades
+description: Cambios recientes en Catholic Office.
+---
+
+:::tip
+Las novedades más recientes aparecen primero, y luego en orden descendente.
+:::
+
+## Diciembre de 2026
+
+- **Planificador litúrgico**: Planifica cada misa, boda, funeral u otra celebración en un solo lugar. Agrega lecturas (con búsqueda en el leccionario), música, ministros, notas y comentarios para tu equipo. Usa listas de verificación y plantillas reutilizables, y abre una **hoja de celebración** imprimible para cualquier plan. Consulta la [guía del Planificador litúrgico](/es/guides/liturgy_planner/overview/).
+- **Archivos litúrgicos**: Sube música, lecturas y otros documentos litúrgicos, y compártelos con un enlace que vence a los 7, 14, 30 o 90 días. Los archivos que nadie usa durante 18 meses pasan primero a una cola de eliminación, con un período de gracia de 30 días. Consulta [Archivos compartidos](/es/guides/shared_files/overview/).
+- **Asistente de eventos RSVP**: Un asistente de cinco pasos para crear un evento RSVP, agregar invitados y enviar invitaciones. Consulta [Asistente de eventos](/es/guides/rsvp_invites/event_wizard/).
+- **Renovación del editor de inscripciones**: Pestañas más claras para detalles, preguntas, cupos o turnos, y para compartir. Agrega un código QR y un volante para cada formulario.
+- **Traducciones al español**: Gran parte de la aplicación ya aparece en español, incluido el Planificador litúrgico.
+- **Horario de presidentes**: Los nombres cortos del clero ahora aparecen en los horarios publicados.
+
+## Noviembre de 2026
+
+- **Seguimiento VIRTUS Ambiente Seguro**: Registra la capacitación, las verificaciones de antecedentes, el Código de Conducta y las renovaciones de personal y voluntarios. Sincroniza voluntarios, encuentra duplicados y envía recordatorios antes de que venzan. Consulta la [guía de VIRTUS](/es/guides/virtus/overview/).
+- **Horario de voluntarios para misas**: La asignación automática llena los espacios abiertos según tus reglas y una rotación justa. Cada rol tiene su propio horario **Borrador** y **Publicado**, y los voluntarios solo ven los roles publicados. Consulta [Horario de voluntarios](/es/guides/volunteers/mass_schedule/).
+- **Cierres parroquiales y calendario de días festivos**: Registra días festivos federales, solemnidades y cierres parroquiales para que bloqueen salas en el calendario. Consulta [Cierres parroquiales](/es/guides/parish_closures/closures_and_holidays/).
+- **Listas de espera y cupos en inscripciones**: Limita cuántos lugares, artículos o reservas puede tomar una persona. Quienes están en lista de espera pasan a confirmados cuando se libera un lugar. Al cancelar un evento de inscripción, se notifica a todas las personas afectadas, y el personal recibe una alerta de quienes no pudieron ser notificados. Consulta [Inscripciones](/es/guides/signups/overview/).
+- **Resúmenes de aprobación por correo**: Recibe un correo con el resumen de las solicitudes de evento pendientes y sus cambios, en lugar de un correo por cada solicitud.
+- **Solicitudes de eventos en lenguaje natural**: Escribe una solicitud en una oración, como "Misa el sábado a las 5pm en la iglesia", y el formulario llena la fecha, la hora, la sala y el ministerio para que los revises.
+- **Solicitudes de eventos a largo plazo**: Elige Corto plazo o Largo plazo al solicitar un evento, para que los eventos recurrentes sigan un proceso de aprobación más claro.
+
+## Agosto de 2026
+
+- **Archivos de sacramentos y eventos**: Módulos de seguimiento para **expedientes de matrimonio**, **expedientes de bautismo** (incluidos los formularios públicos de inscripción en línea para padres), **expedientes de quinceañera**, **expedientes de funeral** y **expedientes de alquiler de instalaciones**, con listas de requisitos personalizables y carga de documentos digitales.
+- **Cuentas por cobrar y libro de deudas**: Control centralizado de cuotas, depósitos, pagos y estados de cuenta imprimibles de todos los expedientes sacramentales y de alquiler.
+- **Pastoral y atención a domicilio**: Triaje completo de llamados urgentes, con asignación de visitas a sacerdotes o EMHC, tarjetas imprimibles, directorio de residencias de cuidado, registro de visitas a domicilio e integración en tiempo real con Slack.
+- **Horario de presidentes y intenciones de misa**: Programador automático de sacerdotes y diáconos con sincronización del calendario litúrgico de la USCCB, fuentes de calendario iCal, enlaces públicos de horarios y control de estipendios de intenciones de misa.
+- **Tareas parroquiales y tableros Kanban**: Gestión colaborativa de tareas con vistas de tablero (Kanban), tabla, calendario y cronograma, columnas de flujo personalizables, etiquetas y listas de verificación.
+- **Menciones y registro de actividad unificados**: Panel de notificaciones de **@menciones** en tiempo real con accesos directos a los registros y un registro de auditoría de actividad de todo el equipo.
+- **Asistente de solicitud de eventos e incrustaciones públicas**: Un asistente paso a paso para solicitar eventos y calendarios incrustables para los sitios web de la parroquia.
+
+## Abril de 2026
+
+- **Nuevo sistema de menciones y etiquetas**: Ahora puedes mencionar o etiquetar a otros usuarios en Recepción y áreas relacionadas. Quienes son etiquetados reciben notificaciones dentro de la aplicación.
+- **Mejoras en el panel de Recepción**: Panel modernizado y accesos rápidos mejorados.
+- **Mejoras en la cola de Recepción**: Muestra hasta 5 eventos próximos o pendientes.
+- **Solicitudes de eventos recurrentes (a largo plazo)**: Puedes solicitar eventos que se repiten, como semanales, mensuales o de temporada.
+- **Tipo de solicitud**: Elige **Corto plazo** o **Largo plazo** al enviar una solicitud.
+- **Mejoras en la lista de eventos**: Nombre, ministerio y solicitante a la vista, filtro por usuario y búsqueda más fácil.
+
+## Octubre de 2025
+
+- **Nuevo programador de presidentes**: Los párrocos pueden coordinar de manera más eficiente la asignación de sacerdotes a todas sus liturgias.
+
+## Junio de 2025
+
+- Lanzamiento de dos funciones nuevas: **Invitaciones y RSVP** y **Registro de llaves**.
+  - Invitaciones y RSVP envían invitaciones y ayudan a llevar el control de los invitados.
+  - El registro de llaves permite llevar un control más fácil de las llaves de la oficina.
+
+:::note
+Las novedades anteriores a junio de 2025 se publican solo en inglés. [Ver historial en inglés](/getting-started/updates/).
+:::
