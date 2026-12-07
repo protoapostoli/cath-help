@@ -35,5 +35,5 @@ Mantén un rol en Borrador mientras lo trabajas, y publícalo cuando esté listo
 
 ## Siguientes pasos
 
-- [Asignación automática](/guides/volunteers/auto_assign/) (en inglés)
+- [Asignación automática](/es/guides/volunteers/auto_assign/)
 - [Referencia del horario de voluntarios](/es/reference/volunteer_schedule/)

@@ -14,8 +14,8 @@ La biblioteca de **Archivos litúrgicos** (`/liturgy-planner/files`) guarda los 
 
 ## Secciones
 
-- [Subir, adjuntar y compartir archivos](/guides/shared_files/uploading_and_sharing/) (en inglés)
-- [Retención, eliminación y cómo conservar un archivo](/guides/shared_files/retention_and_deletion/) (en inglés)
+- [Subir, adjuntar y compartir archivos](/es/guides/shared_files/uploading_and_sharing/)
+- [Retención, eliminación y cómo conservar un archivo](/es/guides/shared_files/retention_and_deletion/)
 - [Referencia de archivos compartidos](/es/reference/shared_files/)
 
 :::note

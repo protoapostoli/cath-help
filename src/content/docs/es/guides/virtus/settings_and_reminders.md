@@ -30,4 +30,4 @@ Los recordatorios son tan buenos como los registros. Ejecuta **Sincronizar volun
 ## Relacionado
 
 - [Resumen de VIRTUS](/es/guides/virtus/overview/)
-- [Referencia de VIRTUS](/reference/virtus/) (en inglés)
+- [Referencia de VIRTUS](/es/reference/virtus/)

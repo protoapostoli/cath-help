@@ -30,4 +30,4 @@ Cualquier persona con el enlace puede abrir el archivo hasta que venza o se elim
 
 ## Eliminar un archivo
 
-Usa **Eliminar** para mover un archivo a la **Cola de eliminación**. Usa **Eliminar ahora** solo si estás seguro. Consulta [Retención, eliminación y cómo conservar un archivo](/es/guides/shared_files/retention_and_deletion/) (en inglés).
+Usa **Eliminar** para mover un archivo a la **Cola de eliminación**. Usa **Eliminar ahora** solo si estás seguro. Consulta [Retención, eliminación y cómo conservar un archivo](/es/guides/shared_files/retention_and_deletion/).

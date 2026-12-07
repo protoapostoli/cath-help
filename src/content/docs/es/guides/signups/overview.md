@@ -29,7 +29,7 @@ Cada formulario tiene un enlace directo, un código QR y un volante imprimible. 
 
 ## Siguientes pasos
 
-- [Crear un formulario](/guides/signups/build_a_form/) (en inglés)
-- [Respuestas y listas de espera](/guides/signups/responses_and_waitlist/) (en inglés)
-- [Compartir, volantes y asistencia](/guides/signups/sharing_and_check_in/) (en inglés)
+- [Crear un formulario](/es/guides/signups/build_a_form/)
+- [Respuestas y listas de espera](/es/guides/signups/responses_and_waitlist/)
+- [Compartir, volantes y asistencia](/es/guides/signups/sharing_and_check_in/)
 - [Referencia de formularios de inscripción](/es/reference/signup_form/)

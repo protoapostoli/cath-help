@@ -16,6 +16,6 @@ description: Crea una invitación, envíala a los invitados, recibe confirmacion
 ## Secciones
 
 - [Asistente de eventos RSVP](/es/guides/rsvp_invites/event_wizard/)
-- [Crear invitaciones](/guides/rsvp_invites/createinvite/) (en inglés)
-- [Lista de invitados](/guides/rsvp_invites/guestlist/) (en inglés)
+- [Crear invitaciones](/es/guides/rsvp_invites/createinvite/)
+- [Lista de invitados](/es/guides/rsvp_invites/guestlist/)
 - [Referencia del asistente RSVP](/es/reference/rsvp_event_wizard/)

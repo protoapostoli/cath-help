@@ -11,4 +11,4 @@ El correo indica que algunos archivos litúrgicos no se han abierto, descargado 
 
 **Si no estás seguro:** pregunta a un administrador del Planificador litúrgico antes de que termine el período de gracia. El administrador puede poner una retención en el archivo para que no vuelva a entrar en la cola.
 
-Consulta [Retención, eliminación y cómo conservar un archivo](/es/guides/shared_files/retention_and_deletion/) (en inglés).
+Consulta [Retención, eliminación y cómo conservar un archivo](/es/guides/shared_files/retention_and_deletion/).

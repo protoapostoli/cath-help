@@ -31,5 +31,5 @@ Los planes se comparten con las personas que agregas como **colaboradores**. Los
 
 ## Siguientes pasos
 
-- [Crear y trabajar en un plan](/guides/liturgy_planner/plans/) (en inglés)
+- [Crear y trabajar en un plan](/es/guides/liturgy_planner/plans/)
 - [Referencia del Planificador litúrgico](/es/reference/liturgy_plan/)

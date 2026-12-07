@@ -9,7 +9,7 @@ description: El área de recepción para llamadas, visitantes, llamados de enfer
 
 - **Registrar un evento** por cada llamada, mensaje, consulta de intención de misa o visita sin cita. Clasifícalo por tipo para encontrarlo fácil después.
 - **Etiquetar a un miembro del personal** con `@Nombre` para enviarle una notificación de inmediato.
-- **Enviar un llamado de enfermo** cuando alguien necesita oraciones, una visita de un EMHC o de un sacerdote. Consulta [Llamados de enfermos](/es/guides/reception/sickcall/) (en inglés).
+- **Enviar un llamado de enfermo** cuando alguien necesita oraciones, una visita de un EMHC o de un sacerdote. Consulta [Llamados de enfermos](/es/guides/reception/sickcall/).
 - **Prestar llaves** a líderes de ministerios y proveedores con el [Registro de llaves](/es/guides/keylog/aoverview/).
 
 ## Modo Valet
@@ -22,5 +22,5 @@ El acceso a Recepción es un permiso. Pide a un administrador de la parroquia si
 
 ## Relacionado
 
-- [Registro de eventos](/guides/reception/event_log/) (en inglés)
-- [Llamados de enfermos](/guides/reception/sickcall/) (en inglés)
+- [Registro de eventos](/es/guides/reception/event_log/)
+- [Llamados de enfermos](/es/guides/reception/sickcall/)

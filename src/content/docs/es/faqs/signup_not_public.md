@@ -13,4 +13,4 @@ Revisa estos puntos en orden:
 
 Si nada de esto aplica, abre el enlace para compartir del formulario y pruébalo en un teléfono en una ventana privada.
 
-Consulta [Crear un formulario](/es/guides/signups/build_a_form/) (en inglés).
+Consulta [Crear un formulario](/es/guides/signups/build_a_form/).

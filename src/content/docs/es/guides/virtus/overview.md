@@ -32,5 +32,5 @@ Haz clic en cualquier persona para:
 
 ## Siguientes pasos
 
-- [Configuración y recordatorios de VIRTUS](/guides/virtus/settings_and_reminders/) (en inglés)
-- [Referencia de VIRTUS](/reference/virtus/) (en inglés)
+- [Configuración y recordatorios de VIRTUS](/es/guides/virtus/settings_and_reminders/)
+- [Referencia de VIRTUS](/es/reference/virtus/)

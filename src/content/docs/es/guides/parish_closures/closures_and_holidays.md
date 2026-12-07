@@ -33,4 +33,4 @@ Un cambio en un cierre puede generar conflicto con un evento ya reservado ese dÃ
 
 ## Siguientes pasos
 
-- [Referencia de cierres parroquiales](/reference/parish_closures/) (en inglÃ©s)
+- [Referencia de cierres parroquiales](/es/reference/parish_closures/)

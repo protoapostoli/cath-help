@@ -37,7 +37,7 @@ Agrega, edita y reordena preguntas. Marca una pregunta como **obligatoria** si l
 
 ## 4. Compartir
 
-Copia el **enlace directo**, descarga el **código QR** o imprime un **volante** listo para publicar. Consulta [Compartir, volantes y asistencia](/es/guides/signups/sharing_and_check_in/) (en inglés).
+Copia el **enlace directo**, descarga el **código QR** o imprime un **volante** listo para publicar. Consulta [Compartir, volantes y asistencia](/es/guides/signups/sharing_and_check_in/).
 
 :::tip
 Prueba el formulario tú mismo en un teléfono antes de cambiarlo a **Abierto**. Envía un registro de prueba y bórralo después desde **Respuestas**.
