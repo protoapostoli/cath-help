@@ -1,47 +1,75 @@
 ---
 title: User Permissions & Roles
-description: Granular role-based access control and module permissions in CatholicOffice.
+description: What each permission lets a staff member, clergy member, or volunteer see and do, and how to change them.
 ---
 
-Parish Administrators can configure granular, role-based permissions for staff members, clergy, and ministry volunteers.
+Parish administrators decide what each member can use. Permissions are set per person, one feature at a time.
 
----
+## Change someone's permissions
 
-## Modifying User Permissions
+1. Click your **parish name** at the top of the page.
+2. Open **Member Permissions**.
+3. Find the person and open their permissions.
+4. Turn each permission on or off, then click **Save Changes**.
 
-1. Click your parish name in the top navigation bar.
-2. Select **Member Permissions** (`/permissions`).
-3. Locate the user you wish to edit and click **Edit Permissions** (`/permissions/edit/{id}`).
-4. Toggle the specific feature permissions below and click **Save Changes**.
+:::note
+Only someone with **Set Permissions** can change permissions. Be careful with **Parish Administration** items, which give broad control of the parish office.
+:::
 
----
+## View and manage
 
-## Available Permission Matrix
+Many features have two switches:
 
-### 1. Calendar & Scheduling
-- **Can Request Events**: Allows submitting event and room booking requests.
-- **Can Approve Events**: Grants approval authorization for pending calendar requests.
-- **Can Create / Modify Events**: Direct edit and bypass permissions for calendar bookings.
-- **Can Create Ministries**: Ability to register new parish ministries and leadership rosters.
+- **View** lets someone see the feature.
+- **Manage** lets them change it.
 
-### 2. Liturgy & Presider Scheduling
-- **Can Access Presider Schedule**: View-only access to liturgical presider assignments.
-- **Can Manage Presider Schedule**: Assign priests, deacons, and homilists across parish Masses.
+For example, a person can view the Presider Schedule without being able to change it.
 
-### 3. Sacramental & Event Files
-- **Can Access Marriage Files**: Full management of marriage intake, canonical files, and weddings.
-- **Can Access Baptism Files**: Manage infant/child baptisms and review online public registrations.
-- **Can Access Quinceañera Files**: Manage Quinceañera candidates, requirements, and liturgies.
-- **Can Access Funeral Files**: Coordinate mortuary contacts, family planning, and Order of Christian Funerals liturgies.
-- **Can Access Rental Files**: Manage parish hall bookings, contracts, and security deposits.
+## Permissions by group
 
-### 4. Pastoral Care & Homebound Ministry
-- **Can Manage Pastoral Care**: Access sick calls, emergency triage, and care facility directories.
-- **Can Manage Homebound**: Manage homebound parishioner directory and view contact details.
-- **Is EMHC (Extraordinary Minister of Holy Communion)**: Assign to homebound visits and receive EMHC notifications.
+**Calendar & Events**
 
-### 5. Parish Tasks & Administration
-- **Can Manage Tasks**: Create, configure, and assign parish task boards and columns.
-- **Can Manage Keys**: Check-in, check-out, and audit physical parish facility keys.
-- **Reception Access**: Access front desk event logging and valet reception tools.
-- **Can Set Permissions**: Grants ability to invite new staff and modify permissions of other users.
+- **Request Event**: submit event and room requests.
+- **Create Event**: add events straight onto the calendar.
+- **Approve Event**: approve or decline requests for ministries.
+- **Modify Event**: edit and cancel existing events.
+- **Invites & RSVPs**: send invitations and manage responses.
+- **Sign-ups & Registrations** (view or manage): build class registrations and volunteer sign-up forms.
+
+**Mass & Liturgy**
+
+- **Presider Schedule** (view or manage): the schedule of priests for each Mass.
+- **Mass Volunteer Schedule** (view or manage): lectors, servers, ushers, and their families. Shown only when this feature is on for your parish.
+- **Mass Intentions** (view or manage): the intention book, requests, and printed lists.
+- **Liturgy Planner** (view or manage): view and comment on plans, or plan ministers, rites, readings, and music.
+
+**Sacraments & Records**
+
+- **Baptism Files**, **Marriage Files**, **Quinceañera Files**, **Funeral Files**: preparation files for each sacrament.
+- **Sacramental Certificates** (view or manage): register records, certificate requests, and printing. Either switch also sends alerts for new requests.
+
+**Pastoral Care**
+
+- **Extraordinary Minister (EMHC)**: trained to distribute Holy Communion.
+- **Homebound Minister**: receives new homebound requests, claims people, and logs visits.
+- **Homebound Coordinator**: sees every homebound person, assigns ministers, and changes homebound settings.
+
+**Front Office**
+
+- **Reception**: use the reception area and run its reports.
+- **Key Log**: check keys in and out and see their history.
+- **Hall & Room Rentals**: rental files for the hall and meeting rooms.
+- **Task Manager**: create task boards and manage task workflows.
+
+**Parish Administration**
+
+- **Manage Ministries**: create and edit ministries.
+- **VIRTUS Safe Environment** (view or manage): view compliance status, or manage records, imports, and reminders.
+- **Member Management**: invite new members and remove existing ones.
+- **Set Permissions**: change what other members can do.
+- **Manage Parish**: full control of the parish.
+
+## Related
+
+- [FAQ: How do I grant permissions to staff or ministry leaders?](/faqs/managing_permissions/)
+- [Invite a new user](/guides/accounts/invite/)
