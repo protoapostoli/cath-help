@@ -7,7 +7,7 @@ description: Registra las solicitudes de certificados sacramentales, transcribe 
 
 ## Crear una solicitud
 
-Haz clic en **Nueva solicitud** para registrar una solicitud por teléfono, en persona o por correo. Las solicitudes hechas en el portal en línea aparecen aquí automáticamente.
+Haz clic en **Nueva solicitud** (*New Request*) para registrar una solicitud por teléfono, en persona o por correo. Las solicitudes hechas en el portal en línea aparecen aquí automáticamente.
 
 ## Transcribir y verificar
 

@@ -24,7 +24,7 @@ Agrega enlaces o pasos propios de la parroquia. Los nuevos voluntarios los ven c
 Elige cuántos días antes del vencimiento se envía un recordatorio y a quién (personal, voluntarios o ambos). El sistema envía los recordatorios una vez al día.
 
 :::note
-Los recordatorios son tan buenos como los registros. Ejecuta **Sincronizar voluntarios** en el panel después de agregar personas para que queden incluidas.
+Los recordatorios son tan buenos como los registros. Ejecuta **Sincronizar voluntarios** (*Sync Volunteers*) en el panel después de agregar personas para que queden incluidas.
 :::
 
 ## Relacionado

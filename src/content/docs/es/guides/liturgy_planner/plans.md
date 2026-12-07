@@ -18,7 +18,7 @@ El día litúrgico (la fiesta o el tiempo litúrgico) se calcula automáticament
 
 Cada plan se divide en pestañas en la parte superior:
 
-- **Resumen**: fecha, hora, tipo, estado y detalles de la celebración, como el **color litúrgico**.
+- **Resumen**: fecha, hora, tipo, estado y detalles de la celebración, como el **Color de los ornamentos**.
 - **Lecturas**: las lecturas del día. Consulta [Lecturas y música](/es/guides/liturgy_planner/readings_and_music/).
 - **Música**: cada pieza, por parte de la liturgia. Consulta [Lecturas y música](/es/guides/liturgy_planner/readings_and_music/).
 - **Rito**: las elecciones de rito para la celebración.
@@ -35,7 +35,7 @@ Usa el control de estado en la parte superior del plan para pasar de **Borrador*
 
 ## Copiar un plan
 
-Usa **Copiar desde un plan anterior** para empezar un plan nuevo a partir de uno existente, por ejemplo el Jueves Santo del año pasado. En **Qué copiar**, elige las partes que quieres, como las lecturas, la música o los ministros. Revisa la fecha y los nombres antes de usarlo.
+Usa **Copiar de un plan anterior** para empezar un plan nuevo a partir de uno existente, por ejemplo el Jueves Santo del año pasado. En **Qué copiar**, elige las partes que quieres, como las lecturas, la música o los ministros. Revisa la fecha y los nombres antes de usarlo.
 
 ## Imprimir una hoja de celebración
 

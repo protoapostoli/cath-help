@@ -10,14 +10,14 @@ Una lista de verificación es una serie de tareas que hay que terminar antes de 
 **En un plan:**
 
 1. Abre el plan y ve a **Lista de verificación**.
-2. Haz clic en **Agregar un elemento** para añadir una tarea, o en **Traer una lista guardada** para cargar una que guardaste antes.
+2. Haz clic en **Agregar un punto** para añadir una tarea, o en **Agregar una lista guardada** para cargar una que guardaste antes.
 3. Marca una tarea cuando esté hecha.
 4. Quita una tarea con **Quitar**.
 
 **Guarda una lista que usas a menudo:**
 
 1. Ve a **Listas de verificación** en el menú del Planificador litúrgico.
-2. Haz clic en **Nueva lista de verificación**, ponle un nombre (por ejemplo, "Lista para funerales") y agrega las tareas.
+2. Haz clic en **Nueva lista**, ponle un nombre (por ejemplo, "Lista para funerales") y agrega las tareas.
 3. Guarda. Aparecerá en **Listas guardadas** y podrás traerla a cualquier plan.
 
 ## Plantillas
@@ -27,7 +27,7 @@ Una plantilla es una estructura de plan guardada, como el orden de una boda o de
 **Crear una plantilla desde un plan:**
 
 1. Abre un plan con la estructura que quieres.
-2. Haz clic en **Guardar como plantilla**.
+2. Haz clic en **Guardar como plantilla** (*Save as template*).
 3. Ponle un nombre y guarda.
 
 **Usar una plantilla:**

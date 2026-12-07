@@ -13,7 +13,7 @@ Consulta todas las misas **publicadas** en las que estás programado. Los roles 
 
 Si no puedes asistir a una misa:
 
-1. Haz clic en **Pedir reemplazo** en esa misa.
+1. Haz clic en **Pedir reemplazo** (*Request Sub*) en esa misa.
 2. Los voluntarios calificados reciben una notificación para que alguien pueda cubrir tu lugar.
 
 ## Solicitudes de reemplazo abiertas

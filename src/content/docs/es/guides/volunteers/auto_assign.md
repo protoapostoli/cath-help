@@ -10,13 +10,13 @@ La **Asignación automática** llena los espacios abiertos y no bloqueados del m
 
 ## Revisar antes de aplicar
 
-1. Haz clic en **Vista previa**. Todavía no se guarda nada.
+1. Haz clic en **Vista previa** (*Preview*). Todavía no se guarda nada.
 2. Revisa quién sería asignado y lee los conflictos de reglas.
-3. Haz clic en **Aplicar horario** cuando estés conforme. La asignación automática respeta las fechas de bloqueo, los límites mensuales, los grupos familiares y las parejas Líder/Aprendiz.
+3. Haz clic en **Aplicar horario** (*Apply Schedule*) cuando estés conforme. La asignación automática respeta las fechas de bloqueo, los límites mensuales, los grupos familiares y las parejas Líder/Aprendiz.
 
 ## Borrar asignaciones no bloqueadas
 
-**Borrar no bloqueados** elimina las asignaciones del rol o roles elegidos en este mes. Los espacios bloqueados se mantienen. Úsalo para empezar de nuevo un mes.
+**Borrar no bloqueados** (*Clear Unlocked*) elimina las asignaciones del rol o roles elegidos en este mes. Los espacios bloqueados se mantienen. Úsalo para empezar de nuevo un mes.
 
 ## Escribir una regla
 

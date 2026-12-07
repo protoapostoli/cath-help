@@ -8,8 +8,8 @@ description: Asigna a las personas que sirven en una liturgia, invita colaborado
 La pestaña **Ministros** muestra quién sirve en cada rol de la liturgia.
 
 1. Abre el plan y ve a **Ministros**.
-2. Agrega la persona al rol que va a cubrir, por ejemplo lector, cantor o monaguillo. Usa **Agregar rol** si el rol no aparece todavía.
-3. Para el clero, usa **Agregar clero** y elige su rol.
+2. Agrega la persona al rol que va a cubrir, por ejemplo lector, cantor o monaguillo. Usa **Agregar función** si el rol no aparece todavía.
+3. Para el clero, usa **Agregar clérigo** y elige su rol.
 4. Para quitar a alguien, usa **Quitar**.
 
 Los ministros se mantienen en línea con el horario de voluntarios cuando la misma persona está programada para una misa. Si cambias un ministro en el plan, revisa también el [Horario de voluntarios para misas](/es/guides/volunteers/mass_schedule/).

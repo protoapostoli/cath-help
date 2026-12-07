@@ -9,16 +9,16 @@ Abre un formulario desde **Inscripciones** y ve a **Respuestas**.
 
 | Estado | Significado |
 |---|---|
-| **Confirmado** | El lugar está reservado. |
-| **Pago pendiente** | Esperando el pago, en línea o en la oficina. |
-| **En lista de espera** | En cola. Pasa a Confirmado cuando se libera un lugar. |
-| **Cancelado** | El lugar fue liberado. |
+| **Confirmado** (*Confirmed*) | El lugar está reservado. |
+| **Pago pendiente** (*Pending Payment*) | Esperando el pago, en línea o en la oficina. |
+| **En lista de espera** (*Waitlisted*) | En cola. Pasa a Confirmado cuando se libera un lugar. |
+| **Cancelado** (*Cancelled*) | El lugar fue liberado. |
 
 Cuando alguien cancela, o se libera un lugar, la siguiente persona de la lista de espera pasa a confirmada.
 
 ## Pagos
 
-Filtra o actualiza el estado de pago de cada registro: **Pagado**, **No pagado**, **Pendiente** o **Reembolsado**. Úsalo cuando las familias paguen en la oficina o en línea.
+Filtra o actualiza el estado de pago de cada registro: **Pagado** (*Paid*), **No pagado** (*Unpaid*), **Pendiente** o **Reembolsado** (*Refunded*). Úsalo cuando las familias paguen en la oficina o en línea.
 
 ## Cancelar un evento de inscripción
 
@@ -30,7 +30,7 @@ Revisa la fecha y la lista de personas afectadas antes de confirmar una cancelac
 
 ## Exportar
 
-Haz clic en **Exportar** para descargar la lista completa como archivo CSV para una hoja de cálculo, una lista impresa o una lista de correo.
+Haz clic en **Exportar** (*Export*) para descargar la lista completa como archivo CSV para una hoja de cálculo, una lista impresa o una lista de correo.
 
 ## Relacionado
 

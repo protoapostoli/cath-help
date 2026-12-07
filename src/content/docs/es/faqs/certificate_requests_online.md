@@ -9,6 +9,6 @@ Cuando alguien envía una solicitud a través del portal en línea, aparece auto
 2. Imprime el certificado, o imprime varios a la vez.
 3. Imprime un sobre si el certificado se va a enviar por correo.
 
-Las solicitudes hechas por teléfono, en el mostrador o por correo se agregan con **Nueva solicitud**.
+Las solicitudes hechas por teléfono, en el mostrador o por correo se agregan con **Nueva solicitud** (*New Request*).
 
 Consulta [Solicitudes de certificados](/es/guides/certificates/certificate_requests/).

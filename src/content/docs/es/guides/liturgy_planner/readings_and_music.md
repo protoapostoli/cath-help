@@ -8,13 +8,13 @@ description: Completa las lecturas desde el leccionario y arma la lista de músi
 La pestaña **Lecturas** contiene las lecturas del día.
 
 1. Abre el plan y ve a **Lecturas**.
-2. Haz clic en **Completar desde el Leccionario**. El planificador busca las lecturas de la fecha del plan y las completa.
+2. Haz clic en **Llenar desde el Leccionario**. El planificador busca las lecturas de la fecha del plan y las completa.
 3. Si el leccionario ofrece más de una opción para una lectura, usa **Elegir una opción** para escoger la que usa tu parroquia.
 4. Edita cualquier lectura a mano si tu parroquia usa otro texto o traducción.
 5. Guarda.
 
 :::note
-Completar desde el Leccionario usa la **fecha** del plan. Si las lecturas no parecen correctas, revisa primero la fecha.
+Llenar desde el Leccionario usa la **fecha** del plan. Si las lecturas no parecen correctas, revisa primero la fecha.
 :::
 
 ## Música

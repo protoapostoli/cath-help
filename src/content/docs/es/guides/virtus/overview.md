@@ -16,11 +16,11 @@ Usa el buscador y los filtros para encontrar rápidamente a las personas:
 
 ## Sincronizar voluntarios
 
-Haz clic en **Sincronizar voluntarios** para traer a los voluntarios activos de misas, al personal parroquial y al clero, de modo que nadie quede fuera.
+Haz clic en **Sincronizar voluntarios** (*Sync Volunteers*) para traer a los voluntarios activos de misas, al personal parroquial y al clero, de modo que nadie quede fuera.
 
 ## Encontrar duplicados
 
-Si alguien aparece dos veces, haz clic en **Buscar duplicados** para combinar los registros y conservar su historial en un solo lugar.
+Si alguien aparece dos veces, haz clic en **Buscar duplicados** (*Find Duplicates*) para combinar los registros y conservar su historial en un solo lugar.
 
 ## Actualizar el registro de una persona
 

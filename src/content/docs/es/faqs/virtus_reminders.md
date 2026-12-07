@@ -9,6 +9,6 @@ Si alguien está al día y aun así recibe recordatorios:
 
 1. Abre su registro en el panel de VIRTUS.
 2. Verifica que la fecha de cumplimiento y el requisito estén registrados correctamente.
-3. Si hay un registro duplicado de la misma persona, usa **Buscar duplicados** y combínalos.
+3. Si hay un registro duplicado de la misma persona, usa **Buscar duplicados** (*Find Duplicates*) y combínalos.
 
 Consulta [Configuración y recordatorios de VIRTUS](/es/guides/virtus/settings_and_reminders/).
