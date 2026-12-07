@@ -1,60 +1,66 @@
 ---
 title: Request an Event
-description: Basic outline of how the Event Request page works.
+description: How to request a new event and a room, using the Event Request wizard, the natural-language box, or the recurring wizard.
 ---
 
-This is where you'll spend most of your time when you need a new event on the calendar, and a room reserved for the event. If you read and follow along, this form will be infintiely less intimidating than at first glance. We'll walk you through all the different fields/inputs and explain what each does, which ones you can skip, etc.
+Use **Request New Event** when you need an event on the parish calendar and a room reserved for it. Every request goes to an approver before it is booked.
 
-## How-To Basic
+## Ways to start a request
 
-Requesting a new event couldn't be easier. 
+You can start from any of these:
 
-### Step One
-**First**, you'll need to be logged in. Once you are, you have a few options for getting to the 'Request New Event' page.
+- **Double-click an empty square** on the Parish Calendar. The date and start and end times are filled in for you.
+- **Click Request New Event** on the dashboard.
+- **Click Calendar** at the top of the page, then **Request New Event**.
 
-To get to the '**Request New Event**' page you can:
- - Go to the Parish Calendar, find the date and time you want your event, and then double click on an empty square on the calendar interface.
- - Or, Click the Request New Event square on the dashboard.
- - Or, Click the Calendar button at the top of the page, and then click '**Request New Event**.'
+## Choose the right tool
+
+| Tool | Use it for |
+|---|---|
+| **One-time Event Wizard** | A single date or a few specific dates (a funeral, a wedding, a council meeting) |
+| **Repeating Event Wizard** | Weekly, monthly, or year-long schedules |
+| **Advanced single-page form** | Complex events that need full control over rules, buffers, or several rooms |
+
+## The one-time wizard
+
+1. **Date & Time.** Pick your date or dates, the start and end times, and any setup or cleanup buffer the room needs.
+2. **Room & Resources.** Pick the room and any equipment or clergy you need. Availability is checked live, so you cannot double-book.
+3. **Details & Submit.** Choose the ministry, add a title, a public description, and internal notes. Then submit.
 
 :::tip
-Any of the above options will get you to the right spot to begin requesting a new event. The first option using the Parish Calendar 
-will automatically fill in the date, the start time, and the end time of your event. (This can be really handy if you don't want to mess with dates & times!)
+A title that people will recognize helps. For a Mass in honor of St. Peter, use **Mass - St. Peter** or the naming style your parish uses.
 :::
 
-### Step Two
-**Second**, you'll need to fill out the event details. The bare minimum required details to successfully request an event are listed below. ([Required Details](#inputs)) In Addition to the title, date, start and end times, you'll also need to select a room and which ministry the event belongs to.
+## Request by typing a sentence
 
-Instructions on filling out the various required and optional details can be found further down on this page. Please familiarize yourself with the various inputs and how to fill them out properly.  
+You can type a plain request, such as **Mass Saturday 5pm in the church**, and the form fills in the date, time, room, and ministry it understands. Check each field before you submit, because the form makes its best guess.
 
-## Requesting Events with the Event Wizard
+:::note
+The natural-language box understands weekday names (like Saturday or tue), month names, and times. If a field is wrong, correct it by hand.
+:::
 
-CatholicOffice features a step-by-step **Event Request Wizard** (`/calendar/wizard-request`) to simplify submitting event and room requests.
+## Long-term (recurring) requests
 
-### Using the Wizard:
-1. Navigate to **Calendar** > **Request New Event** (or click `/calendar/wizard-request`).
-2. **Step 1: Event Details**: Enter the title, ministry, public description, and expected attendance.
-3. **Step 2: Dates & Times**: Select single date or multiple dates, start time, end time, and setup/cleanup buffer times.
-4. **Step 3: Room & Facility Selection**: Search and select available parish rooms, halls, or chapels. The system prevents double-booking in real time.
-5. **Step 4: Review & Submit**: Review summary details and click **Submit Request**.
+For weekly Bible studies, monthly council meetings, or seasonal rehearsals, choose **Long-Term** when you start the request, or use the **Repeating Event Wizard**.
 
----
+1. Set the **start time**, **duration**, and any buffers.
+2. Enter the recurrence, such as **weekly tue thu** or **1st sun**, or use the **Smart Frequency Picker**.
+3. Review the generated dates and check the room availability across the whole series.
+4. Submit.
 
-## Recurring & Long-Term Requests
+## Rooms
 
-For weekly Bible studies, monthly council meetings, or seasonal rehearsals:
-1. Click **Request Recurring Event** (`/calendar/request/recurring`).
-2. Set recurrence pattern:
-   - **Frequency**: Daily, Weekly, Bi-Weekly, Monthly (e.g., *1st Tuesday of the month*).
-   - **End Date / Repetition Count**: Specify the semester or annual end date.
-3. Select rooms and submit. The system will generate all instances and check for room conflicts across the entire series.
+Use the room picker to select every room you need. If a room does not appear, it is already booked, or it is blocked by a parish closure. See [Parish Closures](/guides/parish_closures/closures_and_holidays/).
 
----
+## After you submit
 
-## What Happens After Submission?
+- Your request is saved as **Pending**.
+- The ministry leader and the calendar approver are notified.
+- You get an email when the request is approved, changed, or declined.
+- You can see your requests under **My Events**.
 
-- Your request is stored safely in the database in **Pending** status.
-- The designated Ministry Leader and Parish Calendar Administrator are automatically notified.
-- You will receive an automated email notification once your request has been reviewed and approved.
+## Related
 
-
+- [Request an event: reference](/reference/request_event/)
+- [FAQ: Why don't I see my event on the calendar?](/faqs/whereevent/)
+- [FAQ: Can I type my request as a sentence?](/faqs/natural_language_requests/)

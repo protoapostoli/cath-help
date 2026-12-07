@@ -1,5 +1,16 @@
 ---
-title: Delete User
+title: Remove a User
+description: Remove a staff member or volunteer's access to the parish account.
 ---
 
-To remove a user from your parish account, head over to parish settings, find the user you want to delete, and click "**remove**". This preserves their data in the database, but removes their ability to access your parish.
+Removing a user stops them from signing in to your parish. It does not delete the records they created, so the parish's history stays intact.
+
+1. Go to **Parish Settings** and open **Users** (the team members list).
+2. Find the user and click **Remove**.
+3. Confirm.
+
+:::note
+Only people with permission to manage users can remove someone. If you do not see **Remove**, ask a parish administrator.
+:::
+
+If someone needs access again later, invite them again. See [Invite a new user](/guides/accounts/invite/).

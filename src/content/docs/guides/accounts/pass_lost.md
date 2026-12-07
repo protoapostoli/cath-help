@@ -1,12 +1,17 @@
 ---
-title: Lost Password
+title: Forgot Your Password
+description: Reset a password you have forgotten.
 ---
 
-So you've lost your password? No worries!
+1. Go to **app.catholicoffice.com** and open the sign-in page.
+2. Click **Forgot your password?**
+3. Enter the email address on your account and submit.
+4. Open the reset email and follow the link. Choose a new password and save it.
 
- - Head to CatholicOffice.com.
- - At the top of the page, locate and click Login (Yes, I know you lost your password, just bare with me).
- - Next, click on Forgot Your Password?
- - Follow the prompts on the page that pops up, and check your email to reset your password.
- 
-That's it!
+:::note
+The reset link expires after a short time. If it does, request a new one.
+:::
+
+If you do not get the email, check your spam folder. If it is still missing, ask a parish administrator to check the email address on your account.
+
+See also: [Reset your password](/guides/accounts/pass_reset/) and [Two-factor authentication](/guides/accounts/security/).

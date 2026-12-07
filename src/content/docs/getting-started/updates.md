@@ -7,6 +7,25 @@ description: Updates to the site.
 Most recent updates will be at the top, and then continue in descending order.
 :::
 
+## December 2026
+
+- **Liturgy Planner**: Plan each Mass, wedding, funeral, or other liturgy in one place. Add readings (with a lectionary lookup), music, ministers, notes, and comments for your team. Use checklists and reusable plan templates, and open a printable **run sheet** for any plan. See the [Liturgy Planner guide](/guides/liturgy_planner/overview/).
+- **Liturgy Files Library**: Upload music, readings, and other liturgy documents, then share them with a link that expires after 7, 14, 30, or 90 days. Files nobody has used for 18 months go to a deletion queue first, with a 30-day grace period. See [Shared Files](/guides/shared_files/overview/).
+- **RSVP Event Wizard**: A five-step wizard to create an RSVP event, add guests, and send invitations. See [Event Wizard](/guides/rsvp_invites/event_wizard/).
+- **Sign-ups editor overhaul**: Cleaner tabs for details, questions, spots or shifts, and sharing. Add a QR code and flyer for each form.
+- **Spanish translations**: Much of the app now appears in Spanish, including the Liturgy Planner.
+- **Presider schedule**: Clergy short names now appear on published presider schedules.
+
+## November 2026
+
+- **VIRTUS Safe Environment tracking**: Track training, background checks, Code of Conduct, and renewals for staff and volunteers. Sync volunteers, find duplicates, and send reminders before items expire. See the [VIRTUS guide](/guides/virtus/overview/).
+- **Mass volunteer scheduling**: Auto-Assign fills open slots using your rules and fair rotation. Each role has its own **Draft** and **Published** schedule, and volunteers only see roles that are published. See [Mass Volunteer Schedule](/guides/volunteers/mass_schedule/).
+- **Parish closures and holiday schedule**: Record federal holidays, solemnities, and parish closures so they block rooms and show on the calendar. See [Parish Closures](/guides/parish_closures/closures_and_holidays/).
+- **Sign-up waitlists and limits**: Limit how many spots, items, or claims a person can take. Waitlisted people are promoted when a spot opens. Cancelling a sign-up event notifies everyone affected, and staff get an alert for anyone who could not be notified. See [Sign-ups](/guides/signups/overview/).
+- **Approval email digests**: Get a summary email of pending event requests and changes, instead of one email per request.
+- **Natural-language event requests**: Type a request in a sentence, such as "Mass Saturday 5pm in the church," and the form fills in the date, time, room, and ministry for you to check.
+- **Long-term event requests**: Choose Short-Term or Long-Term when requesting an event, so recurring events follow a clearer approval path.
+
 ## August 2026
 
 - **Sacramental & Event Tracking Files**: Released dedicated tracking modules for **Marriage Files**, **Baptism Files** (including public online parent registration forms), **Quinceañera Files**, **Funeral Files**, and **Facility Rental Files**, complete with customizable requirement checklists and digital document uploads.

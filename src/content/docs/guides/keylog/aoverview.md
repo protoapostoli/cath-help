@@ -1,12 +1,18 @@
 ---
-title: Overview
-description: Overview of the Key Log operations.
+title: Key Log Overview
+description: Track parish keys, from creating a key to checking it out and back in.
 ---
 
-The Key Log offers a few useful features. Information on them can be found over on the left.
+The **Key Log** keeps a record of every parish key: which key it is, who has it, and when it came back. Use it at the front desk whenever a key leaves the office.
 
-Key Log Options:
- - Create a new key to track
- - Log the key in
- - Log the key out
- - Take down the parishioner's name and contact details
+## What you can do
+
+- **Create a key** to track. Give it a name and a number or tag so staff can find it quickly.
+- **Check a key out** to a parishioner, ministry leader, or vendor. Record their name and contact details.
+- **Check a key in** when it is returned.
+- **See who has each key** at a glance.
+
+## Pages in this section
+
+- [Create a key](/guides/keylog/createkey/)
+- [Check a key out and in](/guides/keylog/logkey/)
