@@ -1,11 +1,11 @@
 ---
 title: Prueba gratuita
-description: Empieza una prueba gratuita de 7 días para tu parroquia, qué está desactivado durante la prueba y qué pasa cuando termina.
+description: Empieza una prueba gratuita de 30 días para tu parroquia, qué está desactivado durante la prueba y qué pasa cuando termina.
 sidebar:
   order: 2
 ---
 
-La prueba gratuita permite a tu parroquia usar Catholic Office durante 7 días. No necesitas pagar nada.
+La prueba gratuita permite a tu parroquia usar Catholic Office durante 30 días. No necesitas pagar nada.
 
 :::note
 A veces las pruebas gratuitas están cerradas. Si la página dice *Free trials are not open right now*, contáctanos y configuraremos tu parroquia contigo.
@@ -16,7 +16,7 @@ A veces las pruebas gratuitas están cerradas. Si la página dice *Free trials a
 1. Ve a [app.catholicoffice.com/trial](https://app.catholicoffice.com/trial).
 2. Escribe el **nombre de tu parroquia** (*Parish name*), **tu nombre completo** (*Your full name*), **tu correo electrónico** (*Your email*) y una **contraseña** (*Choose a password*).
 3. Haz clic en **Empezar mi prueba gratuita** (*Start my free trial*).
-4. Revisa tu correo y haz clic en el enlace de confirmación. Tus 7 días empiezan cuando haces clic en el enlace.
+4. Revisa tu correo y haz clic en el enlace de confirmación. Tus 30 días empiezan cuando haces clic en el enlace.
 
 Si el correo no llega en unos minutos, revisa tu carpeta de correo no deseado. También puedes iniciar sesión con tu correo y tu contraseña; la página te permite enviar el enlace otra vez.
 
@@ -36,7 +36,7 @@ Lo que está desactivado muestra *Available after your trial* (disponible despu�
 
 ## Cuando termina la prueba
 
-Al terminar los 7 días, verás *Your trial has ended* (tu prueba ha terminado) al iniciar sesión.
+Al terminar los 30 días, verás *Your trial has ended* (tu prueba ha terminado) al iniciar sesión.
 
 - La información de tu parroquia se guarda durante **30 días**, para que puedas continuar donde lo dejaste.
 - Haz clic en **Envíanos un mensaje** (*Send us a message*) para seguir con Catholic Office.

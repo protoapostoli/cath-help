@@ -11,7 +11,7 @@ Welcome to the Catholic Office help docs.
 
 Follow these pages in order:
 
-1. **[Free trial](/getting-started/free_trial/)**: start a 7-day trial for your parish and see what it includes.
+1. **[Free trial](/getting-started/free_trial/)**: start a 30-day trial for your parish and see what it includes.
 2. **[Set up your parish](/getting-started/setup/)**: a short walkthrough of ten steps that gets your parish ready.
 3. **[Bring in your calendar](/getting-started/onboarding/)**: copy the events from the calendar you use today.
 4. **[Plan your year](/guides/master_calendar/year_planner/)**: put Masses, holy days and big parish events on the calendar for the whole year at once.

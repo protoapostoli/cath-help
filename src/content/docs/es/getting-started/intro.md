@@ -15,7 +15,7 @@ La aplicación muestra algunos botones y menús en inglés. En estas páginas, e
 
 Sigue estas páginas en orden:
 
-1. **[Prueba gratuita](/es/getting-started/free_trial/)**: empieza una prueba de 7 días para tu parroquia y conoce lo que incluye.
+1. **[Prueba gratuita](/es/getting-started/free_trial/)**: empieza una prueba de 30 días para tu parroquia y conoce lo que incluye.
 2. **[Configura tu parroquia](/es/getting-started/setup/)**: un recorrido corto de diez pasos que deja lista tu parroquia.
 3. **[Trae tu calendario](/es/getting-started/onboarding/)**: copia los eventos del calendario que usas hoy.
 4. **[Planifica tu año](/es/guides/master_calendar/year_planner/)**: pon en el calendario las misas, los días santos y los grandes eventos de la parroquia de todo el año de una sola vez.
