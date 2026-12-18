@@ -11,7 +11,7 @@ Las novedades más recientes aparecen primero, y luego en orden descendente.
 
 ## Diciembre de 2026
 
-- **Prueba gratuita**: Una parroquia ahora puede probar Catholic Office gratis durante 7 días. Consulta [Prueba gratuita](/es/getting-started/free_trial/).
+- **Prueba gratuita**: Una parroquia ahora puede probar Catholic Office gratis durante 30 días. Consulta [Prueba gratuita](/es/getting-started/free_trial/).
 - **Configura tu parroquia**: Un recorrido corto que deja lista una parroquia nueva, desde los datos de la parroquia hasta invitar al personal. Consulta [Configura tu parroquia](/es/getting-started/setup/).
 - **Trae tu calendario**: Una forma más sencilla de copiar tus eventos desde ParishSoft, Google Calendar, Outlook, una hoja de cálculo y más. Consulta [Trae tu calendario](/es/getting-started/onboarding/).
 - **Planificador del año**: Pon en el calendario las misas, los días santos y los grandes eventos de la parroquia de todo un año de una vez. Consulta [Planifica tu año](/es/guides/master_calendar/year_planner/).

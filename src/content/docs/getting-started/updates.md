@@ -11,7 +11,7 @@ Most recent updates will be at the top, and then continue in descending order.
 
 ## December 2026
 
-- **Free trials**: A parish can now try Catholic Office free for 7 days. See [Free trial](/getting-started/free_trial/).
+- **Free trials**: A parish can now try Catholic Office free for 30 days. See [Free trial](/getting-started/free_trial/).
 - **Set up your parish**: A short walkthrough that gets a new parish ready, from parish details to inviting staff. See [Set up your parish](/getting-started/setup/).
 - **Bring in your calendar**: A simpler way to copy your events from ParishSoft, Google Calendar, Outlook, a spreadsheet and more. See [Bring in your calendar](/getting-started/onboarding/).
 - **Year Planner**: Put Masses, holy days and big parish events on the calendar for a whole year at once. See [Plan your year](/guides/master_calendar/year_planner/).
