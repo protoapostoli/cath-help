@@ -1,6 +1,8 @@
 ---
 title: Novedades
 description: Cambios recientes en Catholic Office.
+sidebar:
+  order: 9
 ---
 
 :::tip
@@ -9,6 +11,11 @@ Las novedades más recientes aparecen primero, y luego en orden descendente.
 
 ## Diciembre de 2026
 
+- **Prueba gratuita**: Una parroquia ahora puede probar Catholic Office gratis durante 7 días. Consulta [Prueba gratuita](/es/getting-started/free_trial/).
+- **Configura tu parroquia**: Un recorrido corto que deja lista una parroquia nueva, desde los datos de la parroquia hasta invitar al personal. Consulta [Configura tu parroquia](/es/getting-started/setup/).
+- **Trae tu calendario**: Una forma más sencilla de copiar tus eventos desde ParishSoft, Google Calendar, Outlook, una hoja de cálculo y más. Consulta [Trae tu calendario](/es/getting-started/onboarding/).
+- **Planificador del año**: Pon en el calendario las misas, los días santos y los grandes eventos de la parroquia de todo un año de una vez. Consulta [Planifica tu año](/es/guides/master_calendar/year_planner/).
+- **Contactar soporte**: Envíanos un mensaje desde la aplicación. Consulta [¿Cómo obtengo más ayuda?](/es/faqs/morehelp/).
 - **Planificador litúrgico**: Planifica cada misa, boda, funeral u otra celebración en un solo lugar. Agrega lecturas (con búsqueda en el leccionario), música, ministros, notas y comentarios para tu equipo. Usa listas de verificación y plantillas reutilizables, y abre una **hoja de celebración** imprimible para cualquier plan. Consulta la [guía del Planificador litúrgico](/es/guides/liturgy_planner/overview/).
 - **Archivos litúrgicos**: Sube música, lecturas y otros documentos litúrgicos, y compártelos con un enlace que vence a los 7, 14, 30 o 90 días. Los archivos que nadie usa durante 18 meses pasan primero a una cola de eliminación, con un período de gracia de 30 días. Consulta [Archivos compartidos](/es/guides/shared_files/overview/).
 - **Asistente de eventos RSVP**: Un asistente de cinco pasos para crear un evento RSVP, agregar invitados y enviar invitaciones. Consulta [Asistente de eventos](/es/guides/rsvp_invites/event_wizard/).

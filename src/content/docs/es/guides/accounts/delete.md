@@ -5,7 +5,7 @@ description: Quita el acceso de un miembro del personal o de un voluntario a la 
 
 Quitar a un usuario le impide iniciar sesión en tu parroquia. No borra los registros que creó, así que el historial de la parroquia se mantiene.
 
-1. Ve a **Configuración de la parroquia** (*Parish Settings*) y abre la lista de **Usuarios** del equipo.
+1. Haz clic en el **nombre de tu parroquia** en la parte superior de la página, abre **Configuración de la parroquia** (*Parish Settings*) y ve a la pestaña **Miembros** (*Members*).
 2. Busca al usuario y haz clic en **Quitar** (*Remove*).
 3. Confirma.
 
