@@ -6,7 +6,7 @@ description: Cómo enviar una solicitud de evento y de reserva de sala en Cathol
 Hay varias formas sencillas de enviar una solicitud de evento en Catholic Office:
 
 1. **Asistente de solicitud de eventos**:
-   - Haz clic en **Calendario** > **Solicitar nuevo evento** en la barra superior (o visita `/calendar/wizard-request`).
+   - Haz clic en **Calendario** > **Reservar un evento** (*Book an Event*) en la barra superior (o visita `/calendar/wizard-request`).
    - Sigue los pasos para ingresar los detalles, elegir fechas y horas, y reservar las salas disponibles.
 
 2. **Desde la cuadrícula del calendario**:

@@ -13,7 +13,7 @@ The **master calendar** is the parish's shared calendar of every Mass, meeting, 
 | **Room Calendar** | Each room's schedule, to see what is free. |
 | **List of Events** | Every event in a list you can search and filter. |
 | **My Events** | Events you requested or are responsible for. |
-| **Request New Event** | Ask for a new event and a room. See [Request an Event](/guides/master_calendar/request_event/). |
+| **Book an Event** | Ask for a new event and a room. See [Request an Event](/guides/master_calendar/request_event/). |
 | **Pending Events** | Requests waiting for approval (approvers only). See [Approval Calendar](/guides/master_calendar/approval_calendar/). |
 | **Parish Closures** | Holidays and closures that block rooms. See [Parish Closures](/guides/parish_closures/closures_and_holidays/). |
 | **Run Reports** | Printable and exportable reports. See [Run Reports](/guides/master_calendar/run_reports/). |

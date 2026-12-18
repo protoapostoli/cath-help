@@ -1,91 +1,61 @@
 ---
-title: Parish Onboarding & Migration Wizard
-description: Step-by-step guide to importing parish calendar data, rooms, and ministries into CatholicOffice.
+title: Bring in your calendar
+description: Copy the events from the calendar your parish uses today into Catholic Office.
+sidebar:
+  order: 4
 ---
 
-The **Parish Onboarding & Migration Wizard** (`/onboarding`) helps parish administrators migrate historical and upcoming events, room bookings, and ministry rosters from legacy church management software into CatholicOffice.
+If your parish keeps its calendar in another program, you can bring those events into Catholic Office. Start from the **Your calendar** step of [Set up your parish](/getting-started/setup/) and click **Bring in my calendar**.
 
----
-
-## Accessing the Onboarding Wizard
-
-:::note[Admin Only]
-The Onboarding Wizard is restricted to **Parish Team Owners** and **Parish Administrators** with permission to manage parish settings.
+:::tip
+Stuck at any point? Click **Can't find it? Send us what you have**. Our support team will help bring your calendar in for you.
 :::
 
-1. Log in with an administrator account.
-2. In the navigation menu or via direct URL, go to `/onboarding`.
+## 1. Where is your calendar today?
 
----
+Choose the program you use now:
 
-## Step-by-Step Onboarding Process
+- ACS Technologies
+- ParishSoft
+- Gabriel Software
+- Planning Center
+- Google Calendar
+- Outlook / Office 365
+- A spreadsheet (Excel)
+- Something else / not sure
 
-The wizard guides you through five automated phases:
+## 2. How to get your calendar out
 
-### Phase 1: Timezone & Source System Presets
-1. **Confirm Parish Timezone**: Select your parish's local timezone (e.g., `America/Chicago`, `America/New_York`, `America/Los_Angeles`).
-2. **Choose Your Source Migration Preset**:
-   CatholicOffice includes built-in column mapping presets for popular platforms:
-   - **ParishSoft**
-   - **Planning Center**
-   - **Google Calendar (CSV export)**
-   - **Microsoft Outlook / Office 365**
-   - **Gabriel Software**
-   - **iCal / ICS Calendar Data**
-   - **Generic CSV** (for custom spreadsheets)
+We show the steps for saving your calendar as a file from the program you chose. When you have the file, click **I have my file**.
 
----
+## 3. Upload
 
-### Phase 2: File Upload & Column Mapping
-1. Upload your exported `.csv` file.
-2. The wizard analyzes the header row and automatically maps standard fields:
-   - **Event Name / Title** *(Required)*
-   - **Start Date & Start Time** *(Required)*
-   - **End Date & End Time** *(Required)*
-   - **Room / Location**
-   - **Ministry / Group**
-   - **Description & Internal Notes**
-   - **Contact / Requester Name & Email**
-3. Review and adjust any unmapped columns using the dropdown selectors.
+Choose the file you saved. It can be a `.csv` or `.ics` file.
 
----
+- We tell you how many events we found.
+- If some dates could not be read, **Some dates need your help** lists them. For each one, type the right date and click **Save**, or click **Skip this event**.
 
-### Phase 3: Room & Ministry Auto-Discovery
-The wizard scans your import file to identify all referenced rooms and ministries:
-- **Auto-Map**: Match imported names to existing rooms or ministries in CatholicOffice.
-- **Auto-Provision**: Automatically create new rooms (e.g., *Parish Hall*, *Bride's Room*, *Youth Room*) and new ministries directly from your import data.
+## 4. Your rooms and ministries
 
----
+- **Your rooms**: we list the room names found in your file. Fix spellings, combine rooms that are the same (give them the same name), remove anything that is not a room, or click **Add a room we missed**.
+- **Your ministries**: we list the groups or categories found. Keep them, combine them, or match them to ministries you already have. If none were found, events are filed under **Imported Data**.
 
-### Phase 4: Import Audit & Duplicate Controls
-Configure how CatholicOffice handles historical data and potential duplicates:
-- **Duplicate Action**:
-  - **Skip Duplicates**: Ignore events that match an existing title, date, and time.
-  - **Update Existing**: Overwrite existing events with imported details.
-  - **Create Copies**: Import all items as new entries.
-- **Date Cutoff Filter**:
-  - **Future Events Only**: Import only events occurring after today.
-  - **Custom Date Cutoff**: Import events after a specific date (e.g., beginning of the fiscal year).
-  - **All Historical Events**: Import the entire calendar history.
-- **Default Status**: Choose whether imported events enter as **Approved** (immediately active) or **Pending** (for review).
+## 5. Here's how your calendar will look
 
----
+Check a sample of your events. Under **How far back?** choose:
 
-### Phase 5: Batch Processing & Summary Report
-1. Click **Start Migration**.
-2. A live progress bar processes your records in optimized batches.
-3. Once complete, review the **Import Summary Report**:
-   - **Total Records Processed**
-   - **Successfully Imported Events**
-   - **Updated Records**
-   - **Skipped Duplicates & Cutoff Events**
-   - **Any Row-Level Errors** (with download log)
+- **Everything in the file**
+- **From today forward**
+- **Pick a date**
 
----
+Click **Import my calendar** when it looks right.
 
-## Next Steps After Onboarding
+## 6. Import
 
-Once your migration is complete:
-1. Open the **[Parish Master Calendar](/guides/master_calendar/aoverview)** to verify imported bookings.
-2. Visit **[User Permissions](/guides/accounts/permissions)** to invite parish staff and assign ministry leaders.
-3. Configure your **[Presider Schedule](/guides/liturgy/presider_schedule)** and **[Fee Templates](/guides/finance/fee_templates)**.
+Keep the page open until it finishes. When you see **Your calendar is in!**, click **Continue setting up**, or **Bring in another calendar** if you have more than one.
+
+Imported events go straight onto the calendar as approved. Events that are already on your calendar, with the same name and start time, are skipped.
+
+:::note
+During a [free trial](/getting-started/free_trial/), a parish can have up to 2,000 calendar events. Every date of a repeating event counts as one event.
+:::

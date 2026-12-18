@@ -6,7 +6,7 @@ description: How to submit an event and room reservation request in CatholicOffi
 Submitting an event request in CatholicOffice can be done in several easy ways:
 
 1. **Event Request Wizard**:
-   - Click **Calendar** > **Request New Event** in the top navigation (or visit `/calendar/wizard-request`).
+   - Click **Calendar** > **Book an Event** in the top navigation (or visit `/calendar/wizard-request`).
    - Follow the step-by-step wizard to enter details, select dates/times, and reserve available rooms.
 
 2. **From the Calendar Grid**:

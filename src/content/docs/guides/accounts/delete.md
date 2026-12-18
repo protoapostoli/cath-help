@@ -5,7 +5,7 @@ description: Remove a staff member or volunteer's access to the parish account.
 
 Removing a user stops them from signing in to your parish. It does not delete the records they created, so the parish's history stays intact.
 
-1. Go to **Parish Settings** and open **Users** (the team members list).
+1. Click your **parish name** at the top of the page, open **Parish Settings**, and go to the **Members** tab.
 2. Find the user and click **Remove**.
 3. Confirm.
 

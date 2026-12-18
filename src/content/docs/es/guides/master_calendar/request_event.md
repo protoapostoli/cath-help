@@ -3,15 +3,15 @@ title: Solicitar un evento
 description: Cómo solicitar un evento nuevo y una sala, con el asistente de eventos, el cuadro de lenguaje natural o el asistente de eventos recurrentes.
 ---
 
-Usa **Solicitar nuevo evento** cuando necesites un evento en el calendario parroquial y una sala reservada para él. Cada solicitud pasa por un aprobador antes de quedar reservada.
+Usa **Reservar un evento** (*Book an Event*) cuando necesites un evento en el calendario parroquial y una sala reservada para él. Cada solicitud pasa por un aprobador antes de quedar reservada.
 
 ## Formas de empezar una solicitud
 
 Puedes empezar desde cualquiera de estos lugares:
 
 - **Haz doble clic en un espacio vacío** del calendario parroquial. La fecha y las horas de inicio y fin se completan solas.
-- **Haz clic en Solicitar nuevo evento** en el panel de inicio.
-- **Haz clic en Calendario** en la parte superior de la página, y luego en **Solicitar nuevo evento**.
+- **Haz clic en Reservar evento** (*Book Event*) en el panel de inicio.
+- **Haz clic en Calendario** en la parte superior de la página, y luego en **Reservar un evento** (*Book an Event*).
 
 ## Elige la herramienta adecuada
 

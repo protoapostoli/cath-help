@@ -3,15 +3,15 @@ title: Request an Event
 description: How to request a new event and a room, using the Event Request wizard, the natural-language box, or the recurring wizard.
 ---
 
-Use **Request New Event** when you need an event on the parish calendar and a room reserved for it. Every request goes to an approver before it is booked.
+Use **Book an Event** when you need an event on the parish calendar and a room reserved for it. Every request goes to an approver before it is booked.
 
 ## Ways to start a request
 
 You can start from any of these:
 
 - **Double-click an empty square** on the Parish Calendar. The date and start and end times are filled in for you.
-- **Click Request New Event** on the dashboard.
-- **Click Calendar** at the top of the page, then **Request New Event**.
+- **Click Book Event** on the dashboard.
+- **Click Calendar** at the top of the page, then **Book an Event**.
 
 ## Choose the right tool
 

@@ -1,91 +1,61 @@
 ---
-title: Asistente de incorporación y migración de la parroquia
-description: Guía paso a paso para importar los datos del calendario, las salas y los ministerios de la parroquia a CatholicOffice.
+title: Trae tu calendario
+description: Copia en Catholic Office los eventos del calendario que tu parroquia usa hoy.
+sidebar:
+  order: 4
 ---
 
-El **Asistente de incorporación y migración de la parroquia** (`/onboarding`) ayuda a los administradores de la parroquia a migrar eventos históricos y próximos, reservas de salas y listas de ministerios desde un sistema de gestión parroquial anterior a CatholicOffice.
+Si tu parroquia lleva su calendario en otro programa, puedes traer esos eventos a Catholic Office. Empieza en el paso **Tu calendario** (*Your calendar*) de [Configura tu parroquia](/es/getting-started/setup/) y haz clic en **Traer mi calendario** (*Bring in my calendar*).
 
----
-
-## Cómo abrir el asistente
-
-:::note[Solo administradores]
-El asistente está limitado a los **propietarios del equipo parroquial** y a los **administradores de la parroquia** que tienen permiso para gestionar la configuración de la parroquia.
+:::tip
+¿Te atoras en algún paso? Haz clic en *Can't find it? Send us what you have*. Nuestro equipo de soporte te ayudará a traer tu calendario.
 :::
 
-1. Inicia sesión con una cuenta de administrador.
-2. En el menú de navegación, o escribiendo la dirección directamente, ve a `/onboarding`.
+## 1. ¿Dónde está tu calendario hoy?
 
----
+Elige el programa que usas ahora (*Where is your calendar today?*):
 
-## Proceso paso a paso
+- ACS Technologies
+- ParishSoft
+- Gabriel Software
+- Planning Center
+- Google Calendar
+- Outlook / Office 365
+- Una hoja de cálculo (*A spreadsheet (Excel)*)
+- Otro programa o no estoy seguro (*Something else / not sure*)
 
-El asistente te guía por cinco fases automáticas.
+## 2. Cómo sacar tu calendario
 
-### Fase 1: zona horaria y sistema de origen
-1. **Confirma la zona horaria de la parroquia**: elige la zona horaria local (por ejemplo, `America/Chicago`, `America/New_York` o `America/Los_Angeles`).
-2. **Elige el preajuste de migración del sistema de origen**:
-   CatholicOffice incluye preajustes de asignación de columnas para plataformas populares:
-   - **ParishSoft**
-   - **Planning Center**
-   - **Google Calendar (exportación CSV)**
-   - **Microsoft Outlook / Office 365**
-   - **Gabriel Software**
-   - **iCal / datos de calendario ICS**
-   - **CSV genérico** (para hojas de cálculo personalizadas)
+Te mostramos los pasos para guardar tu calendario como archivo desde el programa que elegiste. Cuando tengas el archivo, haz clic en *I have my file*.
 
----
+## 3. Subir el archivo
 
-### Fase 2: subida del archivo y asignación de columnas
-1. Sube el archivo `.csv` exportado.
-2. El asistente analiza la fila de encabezados y asigna automáticamente los campos estándar:
-   - **Nombre o título del evento** *(obligatorio)*
-   - **Fecha y hora de inicio** *(obligatorio)*
-   - **Fecha y hora de fin** *(obligatorio)*
-   - **Sala o lugar**
-   - **Ministerio o grupo**
-   - **Descripción y notas internas**
-   - **Nombre y correo electrónico del solicitante o contacto**
-3. Revisa y ajusta las columnas sin asignar con los menús desplegables.
+Elige el archivo que guardaste. Puede ser un archivo `.csv` o `.ics`.
 
----
+- Te decimos cuántos eventos encontramos.
+- Si no pudimos leer algunas fechas, *Some dates need your help* las muestra. Para cada una, escribe la fecha correcta y haz clic en *Save*, o haz clic en *Skip this event*.
 
-### Fase 3: detección automática de salas y ministerios
-El asistente revisa el archivo para identificar todas las salas y ministerios mencionados:
-- **Asignación automática**: relaciona los nombres importados con las salas o ministerios que ya existen en CatholicOffice.
-- **Creación automática**: crea directamente desde los datos importados las salas nuevas (por ejemplo, *Salón parroquial*, *Cuarto de la novia*, *Sala de jóvenes*) y los ministerios nuevos.
+## 4. Tus salas y ministerios
 
----
+- **Tus salas** (*Your rooms*): mostramos los nombres de salas que encontramos en tu archivo. Corrige la ortografía, combina las que sean la misma sala (dales el mismo nombre), quita lo que no sea una sala o haz clic en *Add a room we missed*.
+- **Tus ministerios** (*Your ministries*): mostramos los grupos o categorías que encontramos. Consérvalos, combínalos o asígnalos a ministerios que ya tienes. Si no encontramos ninguno, los eventos se guardan en **Imported Data**.
 
-### Fase 4: auditoría de la importación y control de duplicados
-Configura cómo CatholicOffice maneja los datos históricos y los posibles duplicados:
-- **Acción con duplicados**:
-  - **Omitir duplicados**: ignora los eventos que coinciden con un título, fecha y hora existentes.
-  - **Actualizar existentes**: sobrescribe los eventos existentes con los datos importados.
-  - **Crear copias**: importa todos los elementos como entradas nuevas.
-- **Filtro de fecha de corte**:
-  - **Solo eventos futuros**: importa solo los eventos posteriores a hoy.
-  - **Fecha de corte personalizada**: importa los eventos posteriores a una fecha específica (por ejemplo, el inicio del año fiscal).
-  - **Todos los eventos históricos**: importa todo el historial del calendario.
-- **Estado predeterminado**: elige si los eventos importados entran como **Aprobados** (activos de inmediato) o **Pendientes** (para revisión).
+## 5. Así se verá tu calendario
 
----
+Revisa una muestra de tus eventos. En *How far back?* elige:
 
-### Fase 5: procesamiento por lotes e informe resumen
-1. Haz clic en **Iniciar migración** (*Start Migration*).
-2. Una barra de progreso en vivo procesa tus registros en lotes optimizados.
-3. Al terminar, revisa el **Informe resumen de la importación**:
-   - **Total de registros procesados**
-   - **Eventos importados correctamente**
-   - **Registros actualizados**
-   - **Duplicados y eventos fuera de la fecha de corte omitidos**
-   - **Errores por fila** (con registro descargable)
+- *Everything in the file* (todo el archivo)
+- *From today forward* (de hoy en adelante)
+- *Pick a date* (elegir una fecha)
 
----
+Haz clic en *Import my calendar* cuando todo se vea bien.
 
-## Próximos pasos después de la incorporación
+## 6. Importar
 
-Cuando termines la migración:
-1. Abre el **[Calendario maestro de la parroquia](/es/guides/master_calendar/aoverview/)** para verificar las reservas importadas.
-2. Visita **[Permisos de usuario y roles](/es/guides/accounts/permissions/)** para invitar al personal de la parroquia y asignar a los responsables de los ministerios.
-3. Configura el **[Horario de presidentes](/es/guides/liturgy/presider_schedule/)** y las **[Plantillas de tarifas](/es/guides/finance/fee_templates/)**.
+Deja la página abierta hasta que termine. Cuando veas *Your calendar is in!*, haz clic en *Continue setting up*, o en *Bring in another calendar* si tienes más de uno.
+
+Los eventos importados entran al calendario ya aprobados. Los eventos que ya están en tu calendario, con el mismo nombre y la misma hora de inicio, se omiten.
+
+:::note
+Durante la [prueba gratuita](/es/getting-started/free_trial/), una parroquia puede tener hasta 2,000 eventos en el calendario. Cada fecha de un evento que se repite cuenta como un evento.
+:::
