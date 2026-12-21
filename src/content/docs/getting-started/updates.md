@@ -11,6 +11,11 @@ Most recent updates will be at the top, and then continue in descending order.
 
 ## December 2026
 
+- **Funeral home suggestions**: On a funeral file, start typing the funeral home and the app suggests homes your parish has used before. Pick one and it fills in the coordinator and phone. When a home has more than one coordinator, choose from the list. New coordinators are added to the list when you save, and you can take someone off the list when they leave. See [Funeral Files](/guides/sacramental_files/funeral_files/).
+- **Viewings on the calendar**: A funeral can now have a **Viewing / Visitation** on the parish calendar, separate from the Vigil or Rosary, with its own **Schedule Viewing** button.
+- **Rename calendar events from a file**: On a file's calendar tab, **Rename on calendar** changes an event's title, for example to "Rosary: Andy Anderson". When you change what kind of event it is, the app offers the matching title.
+- **Drawings for sign-up pages**: Choose the drawing on a Warm & friendly sign-up page from 15 line drawings, or leave it plain. See [Build a form](/guides/signups/build_a_form/).
+- **Canceled card payments**: If someone leaves the payment page without paying, they are told they were not charged and their form is filled back in. See [Sign-ups](/guides/signups/overview/).
 - **Free trials**: A parish can now try Catholic Office free for 30 days. See [Free trial](/getting-started/free_trial/).
 - **Set up your parish**: A short walkthrough that gets a new parish ready, from parish details to inviting staff. See [Set up your parish](/getting-started/setup/).
 - **Bring in your calendar**: A simpler way to copy your events from ParishSoft, Google Calendar, Outlook, a spreadsheet and more. See [Bring in your calendar](/getting-started/onboarding/).

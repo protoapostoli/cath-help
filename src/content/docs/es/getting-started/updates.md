@@ -11,6 +11,11 @@ Las novedades más recientes aparecen primero, y luego en orden descendente.
 
 ## Diciembre de 2026
 
+- **Sugerencias de funerarias**: En un expediente de funeral, empieza a escribir la funeraria y la aplicación sugiere las funerarias que tu parroquia ya ha usado. Elige una y se llenan el coordinador y el teléfono. Cuando una funeraria tiene más de un coordinador, elige de la lista. Los coordinadores nuevos se agregan a la lista al guardar, y puedes quitar de la lista a quien ya no trabaje allí. Consulta [Expedientes de funeral](/es/guides/sacramental_files/funeral_files/).
+- **Velorios en el calendario**: Un funeral ahora puede tener un velorio en el calendario parroquial, aparte de la Vigilia o el Rosario. Elige **Viewing / Visitation** (velorio) como tipo de evento, o usa el botón **Schedule Viewing** (programar velorio).
+- **Cambiar el título de eventos desde un expediente**: En la pestaña de calendario de un expediente, **Rename on calendar** (cambiar título en el calendario) cambia el título de un evento, por ejemplo a "Rosario: Andy Anderson". Cuando cambias el tipo de evento, la aplicación ofrece el título correspondiente.
+- **Dibujos para páginas de inscripción**: Elige el dibujo de una página de inscripción con estilo cálido entre 15 dibujos, o déjala sin dibujo. Consulta [Crear un formulario](/es/guides/signups/build_a_form/).
+- **Pagos con tarjeta cancelados**: Si alguien sale de la página de pago sin pagar, se le avisa que no se le cobró y su formulario se vuelve a llenar. Consulta [Inscripciones](/es/guides/signups/overview/).
 - **Prueba gratuita**: Una parroquia ahora puede probar Catholic Office gratis durante 30 días. Consulta [Prueba gratuita](/es/getting-started/free_trial/).
 - **Configura tu parroquia**: Un recorrido corto que deja lista una parroquia nueva, desde los datos de la parroquia hasta invitar al personal. Consulta [Configura tu parroquia](/es/getting-started/setup/).
 - **Trae tu calendario**: Una forma más sencilla de copiar tus eventos desde ParishSoft, Google Calendar, Outlook, una hoja de cálculo y más. Consulta [Trae tu calendario](/es/getting-started/onboarding/).
