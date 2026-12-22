@@ -9,7 +9,7 @@ There are two ways to find events in the system.
 
 ### How to Find an Event via Quick Search
 
-On practically every page you'll notice a little indigo colored circle with a magnifying glass. Click it. 
+On practically every page there is a search box at the top (a round magnifying glass button on phones). Click it, or press **⌘K** (**Ctrl K** on Windows).
  - This will open a small window that will allow you to quickly search the entire database for events where the name matches your search query.
  - You can click "Full Search" to add filters and such.
 

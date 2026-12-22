@@ -28,11 +28,12 @@ Catholic Office remembers the funeral homes your parish works with and the coord
 - **Nothing is overwritten**: If you already typed a contact person or phone, picking a funeral home leaves them as they are.
 - **Add a new coordinator**: Type their name and phone. A note under the boxes says they will be added to that funeral home's list when you save. To add them right away, click **Add to this funeral home now**.
 - **Take someone off the list**: In the **Contact person** list, click **Remove from list** next to a coordinator who has left. Funeral files you already saved keep the name and phone they had. If you type that person again on a future funeral, they come back to the list.
+- **Take a funeral home off the list**: In the **Funeral home** suggestions, click **Remove from list** next to a home your parish no longer uses. This takes its coordinators off the list too. Saved funeral files keep the name they had.
 
 The list is shared by everyone at your parish who works on funeral files, and other parishes never see it. You can use the same boxes when you edit the funeral home on an existing file.
 
 :::tip
-The list keeps names the way they were typed. If you see the same funeral home spelled two ways, pick the spelling you want to keep and use it from now on.
+The list keeps names the way they were typed. If you see the same funeral home spelled two ways, click **Remove from list** next to the spelling you don't want.
 :::
 
 ---

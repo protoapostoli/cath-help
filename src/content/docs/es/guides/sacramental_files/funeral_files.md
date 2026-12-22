@@ -28,11 +28,12 @@ Catholic Office recuerda las funerarias con las que trabaja tu parroquia y los c
 - **No se borra nada**: Si ya escribiste una persona de contacto o un teléfono, elegir una funeraria los deja como están.
 - **Agregar un coordinador nuevo**: Escribe su nombre y su teléfono. Una nota debajo de los cuadros indica que se agregará a la lista de esa funeraria al guardar. Para agregarlo de inmediato, haz clic en **Agregar a esta funeraria ahora** (*Add to this funeral home now*).
 - **Quitar a alguien de la lista**: En la lista de **Persona de contacto**, haz clic en **Quitar de la lista** (*Remove from list*) junto al coordinador que ya no trabaja allí. Los expedientes que ya guardaste conservan el nombre y el teléfono que tenían. Si vuelves a escribir a esa persona en un funeral futuro, regresa a la lista.
+- **Quitar una funeraria de la lista**: En las sugerencias de **Funeraria**, haz clic en **Quitar de la lista** (*Remove from list*) junto a una funeraria que tu parroquia ya no usa. También se quitan sus coordinadores. Los expedientes guardados conservan el nombre que tenían.
 
 La lista la comparten todas las personas de tu parroquia que trabajan con expedientes de funeral, y otras parroquias nunca la ven. Puedes usar los mismos cuadros al editar la funeraria de un expediente existente.
 
 :::tip
-La lista guarda los nombres tal como se escribieron. Si ves la misma funeraria escrita de dos maneras, elige la forma que quieras conservar y úsala de ahora en adelante.
+La lista guarda los nombres tal como se escribieron. Si ves la misma funeraria escrita de dos maneras, haz clic en **Quitar de la lista** (*Remove from list*) junto a la forma que no quieras.
 :::
 
 ---

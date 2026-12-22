@@ -11,6 +11,12 @@ Most recent updates will be at the top, and then continue in descending order.
 
 ## December 2026
 
+- **Files fill in from the calendar**: When you click **Start file** next to an event, the new file reads the event's title, description and staff notes and fills in what it finds, such as names, phone numbers, language and celebrant. It lists what it filled in so you can check it. This works for marriages, baptisms, quinceañeras, funerals and rentals. See [Starting a file from the calendar](/guides/sacramental_files/overview/#starting-a-file-from-the-calendar).
+- **Finds the file you already have**: In the **booked, but no file yet** list, the app suggests a file that looks like it belongs to the event. Click **Link to this file** to connect them. Nothing is linked until you click.
+- **Group baptisms and quinceañeras**: When an event names several children, the app asks which child the file is for. The event stays on the list until each child has a file.
+- **Move between file types**: Links at the top of every file list and file take you straight to **Marriages**, **Baptisms**, **Quinceañeras**, **Funerals** or **Rentals**.
+- **Do more from search**: Press **⌘K** (**Ctrl K** on Windows) or click the search box at the top. Find people, pages and events, ask a question like "when is ash wednesday", start a file by typing "funeral for Mary Jones friday 10am", or add a task with "task: order palms by mar 1".
+- **Funeral home list**: Suggestions now open inside the form, so they no longer cover the boxes below, and you can remove a funeral home your parish no longer uses. See [Funeral Files](/guides/sacramental_files/funeral_files/#funeral-homes-and-their-coordinators).
 - **Funeral home suggestions**: On a funeral file, start typing the funeral home and the app suggests homes your parish has used before. Pick one and it fills in the coordinator and phone. When a home has more than one coordinator, choose from the list. New coordinators are added to the list when you save, and you can take someone off the list when they leave. See [Funeral Files](/guides/sacramental_files/funeral_files/).
 - **Viewings on the calendar**: A funeral can now have a **Viewing / Visitation** on the parish calendar, separate from the Vigil or Rosary, with its own **Schedule Viewing** button.
 - **Rename calendar events from a file**: On a file's calendar tab, **Rename on calendar** changes an event's title, for example to "Rosary: Andy Anderson". When you change what kind of event it is, the app offers the matching title.

@@ -9,7 +9,7 @@ Hay dos formas de encontrar eventos en el sistema.
 
 ### Cómo encontrar un evento con la búsqueda rápida
 
-En casi todas las páginas verás un pequeño círculo color índigo con una lupa. Haz clic en él.
+En casi todas las páginas hay un cuadro de búsqueda en la parte de arriba (un botón redondo con una lupa en los teléfonos). Haz clic en él, o presiona **⌘K** (**Ctrl K** en Windows).
  - Se abrirá una ventana pequeña que te permite buscar rápidamente en toda la base de datos los eventos cuyo nombre coincida con tu búsqueda.
  - Puedes hacer clic en **Búsqueda completa** (*Full Search*) para agregar filtros.
 

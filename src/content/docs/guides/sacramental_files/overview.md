@@ -19,6 +19,33 @@ CatholicOffice includes dedicated modules for:
 
 ---
 
+Use the links at the top of any file list or file to move between file types. You only see the types you have permission to open.
+
+---
+
+## Starting a File from the Calendar
+
+When something is on the calendar but has no file, it appears above your file list under **booked, but no file yet**. Open that list to see each event.
+
+- **Link to this file**: If the app finds a file that fits, it shows **Looks like** or **Could be** with the name. Open the file to check it, then click **Link to this file**. Nothing is linked until you click.
+- **Start file**: Opens a new file with the date and whatever else the event says, such as names, phone numbers, language, celebrant or parents. Staff notes are only used if you have permission to see them.
+- **Not needed**: Use this when an event will never need a file.
+
+### Check what was filled in
+
+The **Found on the calendar event** box lists everything that was filled in. Look it over before you save, especially for people with two last names. When a name is unclear, the app leaves it blank.
+
+- **Marriages**: The couple is filled in using the order on the calendar. If they are the wrong way around, click **Swap bride and groom**.
+- **Baptisms and quinceañeras**: If the event only says "Parent", click **This is the mother** or **This is the father**.
+- **Group events**: When an event names several children, choose which child the file is for. The event stays on the list until each child has a file.
+- **Funerals**: If the event mentions a rosary, viewing or other service with a time, you can choose to add it to the file.
+
+:::tip
+Clear titles work best, such as "Wedding: Mary Jones and John Smith" or "Baptism: Liam Smith".
+:::
+
+---
+
 ## Core Features Shared Across All Files
 
 Every sacramental and event file shares a standardized interface:
